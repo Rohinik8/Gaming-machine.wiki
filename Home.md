@@ -1,5 +1,6 @@
 Welcome to the Gaming-machine wiki!
 
-|A|B|
-|-|-|
-|G|g|
+
+|Slno|components|cost|product|
+|-|-|-|-|
+|1|adsss|1234|ddf|
